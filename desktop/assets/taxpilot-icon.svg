@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TaxPilot desktop icon -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="176" fill="#07543b"/>
+  <path d="M206 232h612v140H584v420H440V372H206z" fill="#ffffff"/>
+  <rect x="692" y="660" width="126" height="132" rx="20" fill="#c5e831"/>
+</svg>

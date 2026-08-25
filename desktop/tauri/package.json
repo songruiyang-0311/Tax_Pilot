@@ -1,0 +1,13 @@
+{
+  "name": "taxpilot-tauri",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "icon": "tauri icon ../assets/taxpilot-icon.svg",
+    "check": "cargo check --manifest-path src-tauri/Cargo.toml",
+    "build": "pnpm --dir ../.. build && tauri build --target x86_64-pc-windows-msvc"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.4"
+  }
+}

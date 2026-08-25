@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Core window capability for the local TaxPilot UI","local":true,"windows":["main"],"permissions":["core:default"]}}

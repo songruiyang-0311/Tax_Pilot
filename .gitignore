@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+target/
+**/target/
+tmp/
+*.log
+*.env
+.env
+coverage/
+dist-electron/
+release/**/*.exe
+release/**/win-unpacked/

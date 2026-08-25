@@ -1,0 +1,17 @@
+{
+  "name": "taxpilot-family-tax-optimizer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-isolation=none src/appShell.test.js src/domain/*.test.js scripts/desktop-contract.test.js scripts/assemble-release.test.js",
+    "test:run": "node --test --test-isolation=none src/appShell.test.js src/domain/*.test.js scripts/desktop-contract.test.js scripts/assemble-release.test.js",
+    "desktop:test": "node --test --test-isolation=none scripts/desktop-contract.test.js",
+    "desktop:electron": "npm --prefix desktop/electron run build",
+    "desktop:tauri": "pnpm --dir desktop/tauri build",
+    "desktop:all": "pnpm desktop:electron && pnpm desktop:tauri",
+    "release:assemble": "node scripts/assemble-release.mjs"
+  }
+}

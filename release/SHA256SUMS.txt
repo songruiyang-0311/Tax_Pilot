@@ -1,0 +1,4 @@
+975902131a1b1155a96c82408e7a400e8f2f1721b04dd02191cdd41b9ff78a8f  electron/TaxPilot-Electron-Portable-0.1.0-x64.exe
+1e299279c767523d9b405fbdad1ec5c1d5ed615dec9089f0d77f2b1c331c87dc  electron/TaxPilot-Electron-Setup-0.1.0-x64.exe
+362e69da434bc27f77c15a3a1989dfaee0f2512bb9cbd6ff3f7db5bdba96cff7  tauri/TaxPilot-Tauri-Setup-0.1.0-x64.exe
+cd0f0bd4a68656b0e1379058e41e75546490eb0425dd0178abe3ea9ea3e8c1de  tauri/TaxPilot-Tauri.exe

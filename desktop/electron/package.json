@@ -1,0 +1,51 @@
+{
+  "name": "taxpilot-electron",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.11.0",
+  "description": "TaxPilot Electron desktop wrapper",
+  "main": "main.cjs",
+  "scripts": {
+    "postinstall": "node node_modules/electron/install.js",
+    "sync-web": "pnpm --dir ../.. build && node scripts/sync-web.mjs",
+    "start": "pnpm sync-web && electron .",
+    "build": "npm run sync-web && electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "43.2.0",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "com.taxpilot.familyoptimizer.electron",
+    "productName": "TaxPilot Electron",
+    "asar": true,
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "../../release/electron"
+    },
+    "files": [
+      "main.cjs",
+      "window-options.cjs",
+      "web/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "artifactName": "TaxPilot-Electron-Setup-${version}-${arch}.${ext}",
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "portable": {
+      "artifactName": "TaxPilot-Electron-Portable-${version}-${arch}.${ext}"
+    }
+  }
+}
